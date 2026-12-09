@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:41:22.591Z",
+  "generated": "2026-12-09T21:15:08.219Z",
   "source": "Google Search Status Dashboard (Ranking, 2021+) merged with curated seed",
   "count": 42,
   "updates": [
@@ -292,7 +292,7 @@
     },
     {
       "start": "2026-12-08",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "type": "spam",
       "name": "December 2026 Spam",
       "note": ""
