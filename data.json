@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T13:20:54.325Z",
+  "generated": "2026-12-18T12:56:40.031Z",
   "source": "Google Search Status Dashboard (Ranking, 2021+) merged with curated seed",
   "count": 43,
   "updates": [
@@ -285,7 +285,7 @@
     },
     {
       "start": "2026-11-24",
-      "end": "2026-11-24",
+      "end": "2026-12-18",
       "type": "core",
       "name": "December 2026 Core",
       "note": ""
