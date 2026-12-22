@@ -15,7 +15,7 @@ The whole thing is a single static HTML page plus a daily data job. No backend, 
 <!-- FORECAST:START -->
 ## Latest forecast
 
-*As of 21 December 2026 — recalculated automatically every day on the live site.*
+*As of 22 December 2026 — recalculated automatically every day on the live site.*
 
 - **Next Google core update window:** ~**14 January 2027 → 10 February 2027**
 - **Central estimate:** ~**7 February 2027**
